@@ -1,0 +1,32 @@
+Scope of the licenses in this repository
+========================================
+
+Copyright (c) 2026 Ibrahim M
+
+That copyright covers the work of this repository: the build script, the
+documentation, the README and the CI workflow. It does not cover the rtw88 driver,
+which is in-tree Linux kernel code and is not stored here.
+
+Everything here is GPL-3.0 (see LICENSE). THIRD_PARTY.md lists every source used,
+with its origin and its license.
+
+Why GPL-3.0
+  The packages this repository builds are kernel modules from the mac80211
+  backports, which are GPL-2.0, and the firmware they load is vendor material.
+  One license for the small amount of code here is easier to honour than a
+  mixture, so the build script and documentation carry GPL-3.0.
+
+The driver is not in this repository
+  rtw88 is in-tree kernel code, GPL-2.0 OR BSD-3-Clause, copyright Realtek
+  Corporation. OpenWrt builds it from the mac80211 backports package that ships
+  with each release. Nothing of it is stored or patched here.
+
+Firmware
+  The firmware this driver loads, /lib/firmware/rtw88/rtw8821c_fw.bin, is Realtek
+  material under the vendor's own terms, not the GPL. It is not stored in this
+  repository: the rtl8821ce-firmware package installs it, and scripts/build.sh
+  builds that package for your kernel.
+
+No warranty
+  Packaging and documentation for someone else's driver. No warranty of any
+  kind, as stated in the GPL text.

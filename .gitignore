@@ -1,0 +1,10 @@
+# build output
+out/
+dist/
+*.apk
+*.ipk
+*.o
+*.ko
+*.mod
+*.mod.c
+*.log

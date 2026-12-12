@@ -166,6 +166,12 @@ more cores it is faster. A second run in the same tree only rebuilds the package
 and takes a minute or two, because the script skips `defconfig` when `.config` is
 already correct.
 
+The same build was also recorded on video for a walkthrough. That session took
+**25 minutes 41 seconds** on the same one-core machine, and the difference is the
+recorder: rendering and encoding frames competed with the build for that single
+core. The 17 minutes 20 seconds above is the clean measurement, with nothing else
+running.
+
 ## If something does not work
 
 | symptom | cause | fix |

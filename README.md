@@ -1,3 +1,5 @@
+[![Watch the build](https://img.shields.io/badge/YouTube-Watch_the_build-FF0000?logo=youtube&logoColor=white)](https://youtu.be/DEUB627RTbk)
+
 # RTL8821CU (rtw88) for OpenWrt 25.12
 
 An OpenWrt recipe for the Realtek RTL8821CU USB Wi-Fi adapter (`0bda:c820`), so
